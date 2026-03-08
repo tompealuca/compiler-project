@@ -1,0 +1,19 @@
+# Compiled classes
+target/
+*.class
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Build artifacts
+*.jar
+!pom.xml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
